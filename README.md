@@ -12,13 +12,14 @@ deployment.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Faden](https://github.com/EldridgeJr/faden) · [live](https://faden-one.vercel.app) | NotebookLM-style AI research app: answers only from your own sources, with clickable citations, hybrid RAG search and two-voice audio summaries | Next.js, TypeScript, Supabase (Postgres + pgvector), OpenAI, Vercel AI SDK |
 | [Nexo](https://github.com/EldridgeJr/nexo-ios) | Real-time options trading terminal (iOS) | Swift, SwiftUI, Claude API, Cloudflare Workers |
 | [Resumind](https://github.com/EldridgeJr/ai-resume-analyzer) | AI-powered resume analysis with ATS scoring | React, React Router 7, Tailwind CSS, Puter.js |
 | [Court99](https://github.com/EldridgeJr/C99) | Platform that prepares clients for court hearings | TypeScript, React, Supabase, PostgreSQL |
 
 ## Tech
 
-`Swift` `SwiftUI` `TypeScript` `React` `Next.js` `Tailwind CSS` `Supabase` `LLM APIs` `GSAP` `three.js`
+`TypeScript` `React` `Next.js` `Node.js` `PostgreSQL` `Supabase` `LLM APIs` `RAG` `Claude Code` `Swift` `SwiftUI` `Tailwind CSS` `Vitest` `Playwright`
 
 ## Contact
 
